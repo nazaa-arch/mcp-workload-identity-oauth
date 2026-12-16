@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mcp-workload-identity-oauth"
+version = "0.1.0"
+description = "WAG-ready workload identity & short-lived scoped OAuth middleware isolating per-agent permissions on MCP servers."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Muhammad Naza Firmansyah" }]
+keywords = ["mcp", "oauth", "workload-identity", "wag", "ai-agents", "security", "middleware"]
+dependencies = []
+
+[project.scripts]
+mcp-wag-auth = "mcp_wag_auth.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["mcp_wag_auth*"]

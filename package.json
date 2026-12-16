@@ -1,0 +1,29 @@
+{
+  "name": "mcp-workload-identity-oauth",
+  "version": "0.1.0",
+  "description": "WAG-ready workload identity & short-lived scoped OAuth middleware isolating per-agent permissions on MCP servers.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "mcp",
+    "oauth",
+    "workload-identity",
+    "wag",
+    "ai-agents",
+    "security",
+    "middleware"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0"
+  }
+}
