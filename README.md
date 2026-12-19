@@ -1,5 +1,7 @@
 # MCP Workload Identity & Scoped OAuth Middleware (WAG-Ready)
 
+[![CI](https://github.com/nazaa-arch/mcp-workload-identity-oauth/actions/workflows/ci.yml/badge.svg)](https://github.com/nazaa-arch/mcp-workload-identity-oauth/actions/workflows/ci.yml) ![Update](https://img.shields.io/badge/label-update%20%7C%202026--12--19-2ea44f) ![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
+
 A lightweight, zero-dependency **Workload Authorization Grant (WAG)**-ready workload identity and short-lived scoped OAuth middleware for **Model Context Protocol (MCP)** servers. Inspired by Anthropic's Workload Authorization Grant pattern, it isolates per-agent permissions, prevents confused-deputy token forwarding, enforces subagent scope attenuation, and maintains a tamper-evident hash-chained audit trail.
 
 ## Why This Exists
