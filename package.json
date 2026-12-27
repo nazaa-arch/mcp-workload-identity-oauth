@@ -1,6 +1,6 @@
 {
   "name": "mcp-workload-identity-oauth",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "description": "WAG-ready workload identity & short-lived scoped OAuth middleware isolating per-agent permissions on MCP servers.",
   "type": "module",
   "main": "./dist/index.js",
